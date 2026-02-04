@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Faculty – Naresh Coaching Center</title>
+    <meta
+      name="description"
+      content="Meet the expert faculty at Naresh Coaching Center, including subject specialists for Maths, Science, JEE, NEET, CUET and Commerce."
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <div id="navbar-placeholder"></div>
+
+    <main>
+      <section>
+        <div class="container">
+          <div class="section-header">
+            <div class="section-kicker">Our Faculty</div>
+            <h1 class="section-title">Mentors Who Shape Futures</h1>
+            <p class="section-subtitle">
+              A handpicked team of passionate educators with years of classroom and competitive
+              exam training experience.
+            </p>
+          </div>
+
+          <div class="faculty-grid">
+            <article class="faculty-card">
+              <div class="faculty-header">
+                <div class="faculty-avatar">NK</div>
+                <div>
+                  <div class="faculty-name">Mr. Naresh Kumar</div>
+                  <div class="faculty-subject">Senior Faculty – Mathematics (JEE / Boards)</div>
+                  <div class="faculty-meta">15+ Years Experience</div>
+                </div>
+              </div>
+              <p class="faculty-body">
+                Specialist in Algebra, Calculus and Coordinate Geometry with a strong focus on
+                building problem-solving skills for JEE Main & Advanced.
+              </p>
+            </article>
+
+            <article class="faculty-card">
+              <div class="faculty-header">
+                <div class="faculty-avatar">PS</div>
+                <div>
+                  <div class="faculty-name">Mrs. Priya Sharma</div>
+                  <div class="faculty-subject">Physics Faculty – NEET & JEE</div>
+                  <div class="faculty-meta">10+ Years Experience</div>
+                </div>
+              </div>
+              <p class="faculty-body">
+                Known for making Physics intuitive through real-life examples and visualisation,
+                with a strong track record of NEET toppers.
+              </p>
+            </article>
+
+            <article class="faculty-card">
+              <div class="faculty-header">
+                <div class="faculty-avatar">AK</div>
+                <div>
+                  <div class="faculty-name">Dr. Anjali Kumar</div>
+                  <div class="faculty-subject">Biology Faculty – NEET</div>
+                  <div class="faculty-meta">MBBS, 8+ Years Experience</div>
+                </div>
+              </div>
+              <p class="faculty-body">
+                Focuses on NCERT-based teaching, diagrams and quick revision techniques tailored
+                for high NEET scores.
+              </p>
+            </article>
+
+            <article class="faculty-card">
+              <div class="faculty-header">
+                <div class="faculty-avatar">RS</div>
+                <div>
+                  <div class="faculty-name">Mr. Rahul Singh</div>
+                  <div class="faculty-subject">Chemistry Faculty – JEE & NEET</div>
+                  <div class="faculty-meta">Organic / Physical Expert</div>
+                </div>
+              </div>
+              <p class="faculty-body">
+                Makes Chemistry scoring through concept maps and structured notes, simplifying
+                reaction mechanisms and numerical problems.
+              </p>
+            </article>
+
+            <article class="faculty-card">
+              <div class="faculty-header">
+                <div class="faculty-avatar">SV</div>
+                <div>
+                  <div class="faculty-name">Ms. Swati Verma</div>
+                  <div class="faculty-subject">Accounts & Business Studies</div>
+                  <div class="faculty-meta">Commerce & CUET</div>
+                </div>
+              </div>
+              <p class="faculty-body">
+                Specialises in Board + CUET integrated teaching for commerce stream students with
+                exam-oriented approach.
+              </p>
+            </article>
+
+            <article class="faculty-card">
+              <div class="faculty-header">
+                <div class="faculty-avatar">AR</div>
+                <div>
+                  <div class="faculty-name">Mr. Amit Rao</div>
+                  <div class="faculty-subject">Foundation Faculty – Maths & Science</div>
+                  <div class="faculty-meta">Olympiads / NTSE</div>
+                </div>
+              </div>
+              <p class="faculty-body">
+                Engaging mentor for middle school students, building interest in Maths & Science
+                through puzzles and experiments.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script>
+      async function loadComponent(id, path, activeNav) {
+        try {
+          const res = await fetch(path);
+          const html = await res.text();
+          document.getElementById(id).innerHTML = html;
+          if (activeNav) {
+            const link = document.querySelector("[data-nav='" + activeNav + "']");
+            if (link) link.classList.add("active");
+          }
+        } catch (e) {
+          console.error("Error loading component:", path, e);
+        }
+      }
+      loadComponent("navbar-placeholder", "components/navbar.html", "faculty");
+      loadComponent("footer-placeholder", "components/footer.html");
+    </script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
+
